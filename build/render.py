@@ -23,14 +23,15 @@ ICON = {
  "hospital": '<rect width="64" height="64" fill="#f6efe6"/><rect x="10" y="18" width="44" height="40" fill="#fff" stroke="#8B5A2B" stroke-width="2"/><rect x="27" y="24" width="10" height="26" fill="#C62828"/><rect x="19" y="32" width="26" height="10" fill="#C62828"/><rect x="40" y="4" width="18" height="10" rx="2" fill="#333"/><rect x="42" y="6" width="4" height="6" fill="#f2b632"/>',
  "boat": '<rect width="64" height="64" fill="#dbe9f5"/><rect y="40" width="64" height="24" fill="#2c6fa6"/><path d="M8 38h48l-8 10H16z" fill="#8B5A2B"/><path d="M4 50c8-4 12 4 20 0s12 4 20 0 12 4 20 0" stroke="#fff" stroke-width="2" fill="none"/>',
  "lock": '<rect width="64" height="64" fill="#e9eef4"/><rect x="14" y="28" width="36" height="28" rx="3" fill="#0D47A1"/><path d="M22 28v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#0D47A1" stroke-width="5"/><circle cx="32" cy="40" r="4" fill="#fff"/><rect x="30" y="42" width="4" height="8" fill="#fff"/>',
+ "strike": '<rect width="64" height="64" fill="#f3e9e9"/><rect x="6" y="34" width="52" height="14" rx="2" fill="#2E7D32"/><rect x="6" y="34" width="17" height="14" fill="#2E7D32"/><rect x="23" y="34" width="18" height="14" fill="#fff"/><rect x="41" y="34" width="17" height="14" fill="#C62828"/><path d="M12 34V14M52 34V14" stroke="#333" stroke-width="3"/><rect x="10" y="10" width="44" height="14" fill="#B3261E"/><text x="32" y="21" font-size="10" font-weight="900" text-anchor="middle" fill="#fff" font-family="Arial">SCIOPERO</text><path d="M4 58h56" stroke="#333" stroke-width="3"/>',
  "ship": '<rect width="64" height="64" fill="#e0eef0"/><rect y="42" width="64" height="22" fill="#00695C"/><path d="M6 40h44l-6 10H12z" fill="#333"/><rect x="34" y="28" width="10" height="12" fill="#555"/><path d="M38 28c0-10 10-12 6-22" stroke="#555" stroke-width="5" fill="none" opacity=".6"/><path d="M14 40c2-8 8-10 12-6 2-6 8-6 8 0" fill="#f08a24"/>',
 }
 
 LEADS = [
  dict(icon="kyiv", region="UKRAINE", tier="OFFICIAL", tag="DAY OF MOURNING",
-      head="Kyiv mourns as Russian strikes keep coming",
-      body="Kyiv holds a day of mourning after Thursday’s strike on a shopping centre killed 5. Overnight into Friday, Russia fired 2 Iskander-M missiles and 138 drones; Odesa flats and offices hit. Germany pledges more IRIS-T air defence.",
-      src="Kyiv city admin · Kyiv Post · Reuters"),
+      head="Kyiv mourns 13 killed in mall strike",
+      body="Toll from a Shahed strike on Kyiv’s Oasis mall rises to 13, with 31 hurt; flags at half-mast. Overnight, Russia fired 2 Iskander-M missiles and 138 drones; Odesa flats hit. Germany pledges more IRIS-T air defence.",
+      src="Mayor Klitschko · Kyiv Post · Reuters"),
  dict(icon="chart", region="GLOBAL MARKETS", tier="REPORTED", tag="AI SELL-OFF",
       head="OpenAI misses revenue goal; AI shares slide worldwide",
       body="WSJ: OpenAI trails its Q4 target, near $50 billion annualised revenue at end-November, flat for two months. The report hits AI-linked stocks from Tokyo to New York.",
@@ -54,8 +55,8 @@ MID = [
       sub="US Army may send ~500 troops to Rafah area"),
  dict(icon="boat", region="W. AFRICA", tier="CONFIRMED", head="100+ missing as migrant boat sinks off Mauritania",
       sub="300+ aboard from Senegal, bound for Canaries"),
- dict(icon="lock", region="SWITZERLAND", tier="REPORTED", head="Roche responds to possible cyberattack",
-      sub="Hackers claim data theft; Roche unconfirmed"),
+ dict(icon="strike", region="ITALY", tier="CONFIRMED", head="Nationwide strike halts trains, flights, schools",
+      sub="CUB, SGB, SI-COBAS walk out; La Scala unions too"),
  dict(icon="ship", region="HORMUZ", tier="CLAIM", head="Iran’s Guards: another tanker hit by sea mine",
       sub="CENTCOM says blockade rerouted 163 ships"),
 ]
@@ -71,10 +72,14 @@ BRIEFS = [
  ("LEBANON", "Hezbollah backers call ‘day of rage’ after clashes", "REPORTED"),
  ("USA", "ICE plans real-time social-media monitoring, report says", "REPORTED"),
  ("SAUDI / SYRIA", "4 Syrian officers killed at Saudi base; ‘training error’", "REPORTED"),
+ ("SWITZERLAND", "Roche probes possible cyberattack", "REPORTED"),
+ ("INDONESIA", "US chip-licence rules stall $3.1bn Zankore AI-cloud loan", "REPORTED"),
+ ("USA", "100+ House Democrats urge repeal of Medicaid work rules", "REPORTED"),
+ ("USA", "Gallup: nearly half of Americans cut necessities for care", "REPORTED"),
 ]
 
 NUMS = [
- ("5", "killed at Kyiv shopping centre"),
+ ("13", "killed at Kyiv’s Oasis mall"),
  ("138", "drones + 2 missiles overnight"),
  ("6.00%", "India repo rate, up 50 bp"),
  ("~$50bn", "OpenAI annualised revenue"),
@@ -123,7 +128,7 @@ h2{font-family:Georgia,serif;font-size:22px;line-height:1.12;margin-bottom:4px}
 h3{font-size:15.5px;line-height:1.16;font-weight:800;margin:2px 0}.sub{font-size:12.8px;color:#444;line-height:1.25}
 .nums{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:12px;background:#111;color:#fff;padding:7px 10px;border-radius:4px}
 .nums b{display:block;font-family:Georgia,serif;font-size:24px;color:#F2C200;line-height:1.05}.nums span{font-size:12px;line-height:1.2;display:block}
-.briefs{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:10px}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-top:8px}
 .br{font-size:14.2px;line-height:1.3;white-space:nowrap;overflow:hidden}.br b{display:inline-block;width:22px;color:#fff;background:#555;text-align:center;border-radius:3px;margin-right:5px;font-size:11.5px}
 .rg{font-weight:800;font-size:11.5px;color:#8B5A2B;margin-right:5px}.br i{font-style:normal;font-weight:900;font-size:11px}
 .foot{position:absolute;left:18px;right:18px;bottom:12px}
@@ -151,7 +156,7 @@ def page():
     excl = " · ".join(f"<b>{e(d)}</b> {e(t)}" for d, t in EXCLUDED)
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
             f'<div class="mast"><h1>The World in One Day</h1><div class="d">{DAY}<span>{n_total} stories · {len(regions)} places · news of Fri 4 Dec only</span></div></div>'
-            f'<div class="strap">Kyiv mourns as Russian strikes go on · an OpenAI revenue miss rattles AI stocks · India’s surprise rate hike · Milei takes the Mercosur chair</div>'
+            f'<div class="strap">Kyiv mourns 13 · an OpenAI revenue miss rattles AI stocks · India’s surprise rate hike · Italy strikes · Milei takes the Mercosur chair</div>'
             f'<div class="leads">{leads}</div>'
             f'<div class="sec">ALSO ON FRIDAY 4 DECEMBER</div><div class="mids">{mids}</div>'
             f'<div class="nums">{nums}</div>'
